@@ -47,7 +47,8 @@
     .social-btn:hover .icon-circle { background: var(--navy); color: white; }
     .social-btn span { font-size: 0.7rem; color: var(--muted); }
     .home-btns { display: flex; gap: 14px; margin-top: 32px; flex-wrap: wrap; }
-    .cta-btn { display: inline-flex; align-items: center; gap: 8px; padding: 14px 32px; background: var(--navy); color: white; border-radius: 4px; font-weight: 600; font-size: 0.95rem; cursor: pointer; border: none; letter-spacing: 0.3px; transition: background 0.2s, transform 0.2s; text-decoration: none; }
+    .cv-buttons { display: flex; gap: 12px; flex-wrap: wrap; }
+    .cta-btn { display: inline-flex; align-items: center; gap: 8px; padding: 14px 32px; background: var(--navy); color: white; border-radius: 4px; font-family: inherit; font-weight: 600; font-size: 0.95rem; cursor: pointer; border: none; letter-spacing: 0.3px; transition: background 0.2s, transform 0.2s; text-decoration: none; }
     .cta-btn:hover { background: var(--accent); transform: translateY(-2px); }
     .cta-btn.outline { background: transparent; border: 2px solid var(--navy); color: var(--navy); }
     .cta-btn.outline:hover { background: var(--navy); color: white; }
@@ -186,8 +187,9 @@
         </a>
       </div>
       <div class="home-btns">
-        <a class="cta-btn" onclick="navigate('contact')"><i class="fas fa-paper-plane"></i> Hire Me</a>
-        <a class="cta-btn outline" href="https://drive.google.com/file/d/12Fi8v0nMRp7Az5zxWeCNEMiPXwyhzBBi/view" target="_blank"><i class="fas fa-download"></i> Download CV</a>
+        <button type="button" class="cta-btn" onclick="navigate('contact')"><i class="fas fa-paper-plane"></i> Hire Me</button>
+        <a class="cta-btn outline" href="https://drive.google.com/file/d/12Fi8v0nMRp7Az5zxWeCNEMiPXwyhzBBi/view" target="_blank" rel="noopener noreferrer"><i class="fas fa-download"></i> Download CV</a>
+        <a class="cta-btn outline" href="https://drive.google.com/file/d/1_e2IsS5oUDvqQYwBMhUF4DLTqqyrKqlS/view" target="_blank" rel="noopener noreferrer"><i class="fas fa-download"></i> Download New CV</a>
       </div>
     </section>
 
@@ -199,26 +201,28 @@
         <div class="about-text">
           <p>Hi! I'm <strong>Sagar Chukkala</strong>, a passionate <strong>Full Stack .NET Developer</strong> and <strong>Angular Developer</strong> with hands-on experience building scalable web applications using C#, ASP.NET Core, Web APIs, MVC, and Angular.</p>
           <p>I specialize in creating end-to-end solutions — from designing robust RESTful APIs and backend architecture with .NET to crafting dynamic, component-driven frontends with Angular. I love clean code, great UI, and solving real-world problems through technology.</p>
+          <p>I also build AI assistant experiences with voice-over, interactive chat boards, email, image and video handling, document support, and video calls, including Databricks AI integrations.</p>
           <div class="about-info">
             <div class="info-row"><span class="info-label">Name:</span><span class="info-val">Sagar Chukkala</span></div>
             <div class="info-row"><span class="info-label">Email:</span><span class="info-val">sagarchukkala212@gmail.com</span></div>
             <div class="info-row"><span class="info-label">From:</span><span class="info-val">India</span></div>
             <div class="info-row"><span class="info-label">Available:</span><span class="info-val">Freelance / Full-time</span></div>
           </div>
-          <div style="margin-top:24px;">
-            <a class="cta-btn outline" href="https://drive.google.com/file/d/12Fi8v0nMRp7Az5zxWeCNEMiPXwyhzBBi/view" target="_blank" style="font-size:0.88rem;padding:10px 22px;"><i class="fas fa-download"></i> Download CV</a>
+          <div class="cv-buttons" style="margin-top:24px;">
+            <a class="cta-btn outline" href="https://drive.google.com/file/d/12Fi8v0nMRp7Az5zxWeCNEMiPXwyhzBBi/view" target="_blank" rel="noopener noreferrer" style="font-size:0.88rem;padding:10px 22px;"><i class="fas fa-download"></i> Download CV</a>
+            <a class="cta-btn outline" href="https://drive.google.com/file/d/1_e2IsS5oUDvqQYwBMhUF4DLTqqyrKqlS/view" target="_blank" rel="noopener noreferrer" style="font-size:0.88rem;padding:10px 22px;"><i class="fas fa-download"></i> Download New CV</a>
           </div>
         </div>
         <div>
           <div class="stats-grid">
             <div class="stat-box" style="background:var(--navy);color:white;">
-              <div class="num">5+</div><div class="lbl">Projects Done</div>
+              <div class="num">6+</div><div class="lbl">Projects Done</div>
             </div>
             <div class="stat-box" style="background:var(--accent);color:white;">
               <div class="num">3+</div><div class="lbl">Years Exp.</div>
             </div>
             <div class="stat-box" style="background:white;color:var(--navy);box-shadow:0 2px 16px rgba(10,82,114,0.08);">
-              <div class="num" style="color:var(--navy)">9+</div><div class="lbl" style="color:var(--muted)">Technologies</div>
+              <div class="num" style="color:var(--navy)">11+</div><div class="lbl" style="color:var(--muted)">Technologies</div>
             </div>
             <div class="stat-box" style="background:white;color:var(--navy);box-shadow:0 2px 16px rgba(10,82,114,0.08);">
               <div class="num" style="color:var(--navy)">∞</div><div class="lbl" style="color:var(--muted)">Curiosity</div>
@@ -263,6 +267,16 @@
           <div class="service-title">UI/UX Design</div>
           <div class="service-desc">Crafting clean, user-centric interfaces that are both beautiful and highly functional.</div>
         </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-wand-magic-sparkles"></i></div>
+          <div class="service-title">AI Assistant Development</div>
+          <div class="service-desc">Building AI assistant experiences with voice-over, chat boards, email workflows, image and video handling, document support, and video calls.</div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-database"></i></div>
+          <div class="service-title">Databricks</div>
+          <div class="service-desc">Creating Databricks-powered data and AI workflows for analytics and intelligent applications.</div>
+        </div>
       </div>
     </section>
 
@@ -279,7 +293,7 @@
             <div class="project-desc">A demo full-stack solution built with ASP.NET Core and Angular showcasing layered architecture and clean code practices.</div>
             <div class="project-footer">
               <div class="project-tags"><span class="tag">.NET</span><span class="tag">Angular</span><span class="tag">C#</span></div>
-              <a class="github-link" href="https://github.com/sagar-chukkala-0305/DemoSolution" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+              <a class="github-link" href="https://github.com/sagar-chukkala-0305" target="_blank" rel="noopener noreferrer" title="Private repository - view GitHub profile"><i class="fab fa-github"></i> GitHub</a>
             </div>
           </div>
         </div>
@@ -327,7 +341,19 @@
             <div class="project-desc">A library management system to manage books, members, and borrowing records with MVC architecture and jQuery.</div>
             <div class="project-footer">
               <div class="project-tags"><span class="tag">MVC</span><span class="tag">jQuery</span><span class="tag">JavaScript</span></div>
-              <a class="github-link" href="https://github.com/sagar-chukkala-0305/OnlineLibraryMangementSystem" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+              <a class="github-link" href="https://github.com/sagar-chukkala-0305" target="_blank" rel="noopener noreferrer" title="Private repository - view GitHub profile"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img" style="background:linear-gradient(135deg,#136d94,#52b788)"><i class="fas fa-hospital"></i></div>
+          <div class="project-body">
+            <div class="project-title">Hospital Management System</div>
+            <div class="project-desc">A hospital management application built with Angular, ASP.NET Core Web API, and MySQL.</div>
+            <div class="project-footer">
+              <div class="project-tags"><span class="tag">Angular</span><span class="tag">ASP.NET Core</span><span class="tag">MySQL</span><span class="tag">AI Assistant</span><span class="tag">Databricks</span></div>
+              <a class="github-link" href="https://github.com/sagar-chukkala-0305/HospitalManagementSystem-Angular-ASPNETCoreWebAPI-MySQL" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub</a>
             </div>
           </div>
         </div>
@@ -361,6 +387,10 @@
             <div class="skill-label"><span>HTML / CSS</span><span>90%</span></div>
             <div class="skill-bar"><div class="skill-fill" data-w="0.90"></div></div>
           </div>
+          <div class="skill-item">
+            <div class="skill-label"><span>AI Assistant Development</span><span>80%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-w="0.80"></div></div>
+          </div>
         </div>
         <div>
           <div class="skill-item">
@@ -382,6 +412,10 @@
           <div class="skill-item">
             <div class="skill-label"><span>TypeScript</span><span>68%</span></div>
             <div class="skill-bar"><div class="skill-fill" data-w="0.68"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span>Databricks</span><span>80%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-w="0.80"></div></div>
           </div>
         </div>
       </div>
@@ -411,6 +445,16 @@
           <div class="team-avatar" style="background:linear-gradient(135deg,#2d6a4f,#52b788)"><i class="fas fa-paint-brush"></i></div>
           <div class="team-name">UI Designer</div>
           <div class="team-role">UX / UI Specialist</div>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar" style="background:linear-gradient(135deg,#7b2d8b,#b05cc7)"><i class="fas fa-robot"></i></div>
+          <div class="team-name">AI Assistant Developer</div>
+          <div class="team-role">Voice, chat, email, media, documents & video calls</div>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar" style="background:linear-gradient(135deg,#136d94,#52b788)"><i class="fas fa-database"></i></div>
+          <div class="team-name">Databricks Specialist</div>
+          <div class="team-role">Data & AI Workflows</div>
         </div>
       </div>
     </section>
@@ -505,7 +549,7 @@
   }
 
   // TYPING EFFECT
-  const roles = ['Full Stack .NET Developer', 'Angular Developer', 'Web Developer', 'Software Engineer'];
+  const roles = ['Full Stack .NET Developer', 'Angular Developer', 'Web Developer', 'Software Engineer', 'AI Assistant Developer'];
   let ri = 0, ci = 0, deleting = false;
   const el = document.getElementById('typing');
   function type() {
